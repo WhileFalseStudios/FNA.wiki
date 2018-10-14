@@ -1,6 +1,6 @@
 XNA's existing content system doesn't suit our needs very well. We like text-based assets, unprocessed binary assets and the ability to pack our data into singular archives. The XNB system is basically the opposite of that in most ways.
 
-The existing XNB system is already documented (see other pages in this wiki), so we know what needs to be replicated. XNB is actually rather self-contained: all we need to do is make sure the asset data gets into the existing C# classes intact.
+The existing XNB system is [already documented](./XNA-Content-System:-The-Ultimate-Authoritarian-Bible-of-Everything), so we know what needs to be replicated. XNB is actually rather self-contained: all we need to do is make sure the asset data gets into the existing C# classes intact.
 
 # Text-based assets
 Text-based assets are cool because version control likes them and we don't need any specialised processing tools to use them (boo MGCB). If I want to add a new character type, all I have to do is crack open VSCode, and in about 10 lines I can have something up and running. It also makes adding new asset types easy on the code side: no need to worry about evil content pipeline projects as well as wanting to die and failing to properly reference MonoGame.Content.Pipeline.dll in a portable way. Just pass in the asset type and the xml path and we can parse it all at runtime. Easy.

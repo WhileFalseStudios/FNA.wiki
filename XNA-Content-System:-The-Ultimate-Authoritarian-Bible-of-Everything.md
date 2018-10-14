@@ -1,1 +1,0 @@
-Documenting the XNA content system so it can be brutally replaced by something designed by a sane person. Yay!

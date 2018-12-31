@@ -31,6 +31,7 @@ count += Content.MountDataPath("game");
 * First, each path specified in *DataSearchPaths.yaml* is queried for a directory specified by the first method argument.
 * Second, each path is searched for a zip file named [argument1].pak.
 * Last, each path is searched for a bigfile table of contents file named [argument1].fat
+
 The mount name can contain subdirectories (i.e. could be "path/to/mount/point"), and by default ALL existent mount points are mounted. It is possible to override this behaviour and only load the FIRST existent mount point by specifying the second method argument as `true` (it has a default value so you do not need to specify `false` if you want to mount them all). The return value of the method tells you how many valid mount points were mounted.
 
 If no suitable mount point is found, there is no error but the return value will be 0.
